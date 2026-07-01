@@ -1,1 +1,2 @@
 requrests
+durabletask==1.4.1
